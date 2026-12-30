@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する呼吸トレーニングアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/breathing-trainer/
+
+## ライセンス
+
+[MIT License](LICENSE)
